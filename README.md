@@ -1,5 +1,9 @@
 # Binary Desk Clock
 
+[![CI](https://github.com/euler2dot7/Binary_Desk_Clock/actions/workflows/ci.yml/badge.svg)](https://github.com/euler2dot7/Binary_Desk_Clock/actions/workflows/ci.yml)
+[![License: GPL v3+](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
+[![PlatformIO](https://img.shields.io/badge/PlatformIO-ESP8266-orange.svg)](https://platformio.org/)
+
 A desk clock that shows the time in binary on an 8×8 LED matrix, driven by an ESP8266.
 It sets itself over Wi-Fi (NTP), is configured from a web page served by the clock itself,
 and also works as a countdown timer and alarm.
@@ -123,6 +127,9 @@ pio test -e native
 - [Installation guide](docs/INSTALL.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Changelog](CHANGELOG.md)
+
+Every push is tested and built on GitHub; the firmware (`firmware.bin`) can be downloaded from the
+latest [CI run](https://github.com/euler2dot7/Binary_Desk_Clock/actions/workflows/ci.yml).
 
 ## License
 
